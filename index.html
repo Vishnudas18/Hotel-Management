@@ -1,0 +1,1101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <title>SAVORA</title>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg bg-white py-3">
+  <div class="container-fluid">
+
+    <!-- Brand -->
+    <a class="navbar-brand" href="#">Savora</a>
+
+    <!-- Toggler for mobile -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Navbar content -->
+    <div class="collapse navbar-collapse" id="navbarContent">
+      <!-- Centered nav links -->
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <a class="nav-link active" href="#home">Home</a>
+<a class="nav-link active" href="#about">About</a>
+<a class="nav-link active" href="#menu">Menu</a>
+<a class="nav-link active" href="#chefs">Chefs</a>
+<a class="nav-link active" href="#events">Events</a>
+
+        <!-- Dropdown example -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle active" href="#" data-bs-toggle="dropdown">Dropdown</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Dropdown 1</a></li>
+            <li class="dropdown-submenu">
+              <a class="dropdown-item dropdown-toggle" href="#">More Options</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Submenu 1</a></li>
+                <li><a class="dropdown-item" href="#">Submenu 2</a></li>
+              </ul>
+            </li>
+            <li><a class="dropdown-item" href="#">Dropdown 2</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item"><a class="nav-link active" href="#">Contact</a></li>
+      </ul>
+
+      <!-- Right corner button -->
+      <div class="d-flex">
+        <a href="#reservation" class="btn btn-primary">Book a Table</a>
+      </div>
+    </div>
+  </div>
+</nav>
+<!-- =========== Hero Section =========== -->
+<!-- Hero Section -->
+<section id="home" class="hero-section py-5">
+  <div class="container">
+    <div class="row align-items-center">
+      
+      <!-- Left side: Text -->
+      <div class="col-lg-6 hero-text">
+        <h1>Savor Authentic Mediterranean Cuisine</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque quam nobis recusandae nemo laudantium perferendis, omnis soluta fugit rerum! Praesentium in placeat dolorem. Similique eum voluptate officiis minus ipsam laudantium.</p>
+        <a href="#" class="btn btn-danger btn-book">Book a Table</a>
+        <a href="" class="btn btn-danger btn-book">View a Menu</a>
+      </div>
+      
+      <!-- Right side: Card -->
+      <div class="col-lg-6 hero-card">
+        <div class="card shadow-lg">
+          <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Mediterranean Dish">
+          <div class="card-body">
+            <h5 class="card-title">Special Offer</h5>
+            <p class="card-text">Enjoy our chef’s special Mediterranean platter with fresh ingredients.</p>
+            <a href="#" class="btn btn-warning btn-sm">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!--Chef Section--->
+<!-- Meet the Chef Section -->
+<section id="about" class="meet-chef-section py-5">
+  <div class="container">
+    <div class="row d-flex align-items-start">
+      
+      <!-- Left side: Chef image -->
+      <div class="col-lg-6 text-center mb-4 mb-lg-0">
+        <img src="https://bootstrapmade.com/content/demo/Savora/assets/img/restaurant/chef-3.webp" 
+             alt="Executive Chef" class="img-fluid rounded shadow-lg chef-img">
+      </div>
+      
+      <!-- Right side: Chef info -->
+      <div class="col-lg-6 d-flex flex-column justify-content-center">
+        <h2>Meet Our Executive Chef</h2>
+        <h5 class="chef-subtitle">Crafting memorable dining experiences since 1999</h5>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+          Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+        </p>
+        <p>
+          Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. 
+          Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+        </p>
+        
+        <!-- Awards -->
+        <div class="awards mt-4 d-flex align-items-center gap-4 flex-wrap">
+          <div class="award text-center">
+            <i class="fas fa-award fa-2x text-warning"></i>
+            <p class="mb-0">James Beard Award</p>
+          </div>
+          <div class="award text-center">
+            <i class="fas fa-award fa-2x text-warning"></i>
+            <p class="mb-0">Michelin Recognition</p>
+          </div>
+        </div>
+        
+        <!-- Quote box -->
+        <div class="chef-quote my-4 p-3 rounded-pill">
+          "Cooking is not just about feeding people; it's about creating moments that bring families and friends together around the table." 
+          <br><strong>- Chef Alessandro Romano</strong>
+        </div>
+        
+        <!-- Buttons -->
+        <div class="chef-buttons mt-3 d-flex gap-3 flex-wrap">
+          <a href="#" class="btn btn-danger btn-book-table">Book a Table</a>
+          <a href="#" class="btn btn-view-menu">View Menu</a>
+        </div>
+        
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Card Section -->
+<!-- Three Cards Section -->
+<section id="events" class="chef-cards-section py-5">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- Card 1 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="chef-card">
+          <div class="card-img-wrapper">
+            <img src="https://bootstrapmade.com/content/demo/Savora/assets/img/restaurant/showcase-2.webp" 
+                 alt="Dish 1">
+            <div class="card-hover-text">
+              Delightful small plates crafted with the freshest ingredients to awaken your taste buds.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="chef-card">
+          <div class="card-img-wrapper">
+            <img src="https://bootstrapmade.com/content/demo/Savora/assets/img/restaurant/main-4.webp" 
+                 alt="Dish 2">
+            <div class="card-hover-text">
+              Savor Mediterranean classics made with passion and authenticity by our expert chefs.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="chef-card">
+          <div class="card-img-wrapper">
+            <img src="https://bootstrapmade.com/content/demo/Savora/assets/img/restaurant/misc-7.webp" 
+                 alt="Dish 3">
+            <div class="card-hover-text">
+              Indulge in sweet creations that perfectly finish your memorable dining experience.
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ======= MENU SECTION ======= -->
+<section id="menu" class="menu-section py-5">
+  <div class="container">
+
+    <!-- Heading -->
+    <div class="text-center mb-5">
+      <h2 class="menu-title">Menu</h2>
+      <p class="menu-subtitle">
+        Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit
+      </p>
+    </div>
+
+    <!-- Menu Categories -->
+    <div class="menu-filters d-flex justify-content-center gap-3 mb-5 flex-wrap">
+      <button class="menu-btn active">Starters</button>
+      <button class="menu-btn">Main Courses</button>
+      <button class="menu-btn">Desserts</button>
+      <button class="menu-btn">Beverages</button>
+    </div>
+
+    <!-- Menu Cards -->
+    <div class="row g-4">
+
+      <!-- Card 1 -->
+      <div class="col-lg-6">
+        <div class="menu-card-large">
+          <div class="menu-img-large">
+            <img src="https://bootstrapmade.com/content/demo/Savora/assets/img/restaurant/starter-6.webp" alt="">
+          </div>
+          <div class="menu-content">
+            <h4>Mediterranean Bruschetta</h4>
+            <p>Grilled artisan bread topped with fresh tomatoes, olive oil, basil and Mediterranean herbs.</p>
+            <div class="menu-footer">
+              <span class="price">$9.95</span>
+              <a href="#" class="menu-order">Order Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-lg-6">
+        <div class="menu-card-large">
+          <div class="menu-img-large">
+            <img src="https://bootstrapmade.com/content/demo/Savora/assets/img/restaurant/starter-3.webp" alt="">
+          </div>
+          <div class="menu-content">
+            <h4>Stuffed Grape Leaves</h4>
+            <p>Traditional vine leaves filled with seasoned rice, herbs and a hint of lemon.</p>
+            <div class="menu-footer">
+              <span class="price">$11.50</span>
+              <a href="#" class="menu-order">Order Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-lg-6">
+        <div class="menu-card-large">
+          <div class="menu-img-large">
+            <img src="https://bootstrapmade.com/content/demo/Savora/assets/img/restaurant/starter-5.webp" alt="">
+          </div>
+          <div class="menu-content">
+            <h4>Classic Hummus Platter</h4>
+            <p>Silky smooth hummus made from chickpeas, tahini, olive oil and warm pita bread.</p>
+            <div class="menu-footer">
+              <span class="price">$8.75</span>
+              <a href="#" class="menu-order">Order Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-lg-6">
+        <div class="menu-card-large">
+          <div class="menu-img-large">
+            <img src="https://bootstrapmade.com/content/demo/Savora/assets/img/restaurant/starter-7.webp" alt="">
+          </div>
+          <div class="menu-content">
+            <h4>Fried Halloumi Cheese</h4>
+            <p>Golden fried halloumi served with honey drizzle and aromatic herbs.</p>
+            <div class="menu-footer">
+              <span class="price">$10.95</span>
+              <a href="#" class="menu-order">Order Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Download Menu Button -->
+    <div class="text-center mt-5">
+      <a href="menu.pdf" class="download-menu-btn" download>
+        <i class="fas fa-file-pdf"></i> Download Full Menu (PDF)
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ======= TESTIMONIALS SECTION ======= -->
+<section class="testimonials-section py-5">
+  <div class="container">
+
+    <!-- Section Heading -->
+    <div class="text-center mb-5">
+      <h2 class="testimonials-title">Testimonials</h2>
+      <p class="testimonials-subtitle">
+        Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit
+      </p>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- Card 1 -->
+      <div class="col-lg-6">
+        <div class="testimonial-card pro">
+          <div class="testimonial-top">
+            <img src="https://bootstrapmade.com/content/demo/Savora/assets/img/person/person-f-5.webp" alt="">
+            <div>
+              <h6>Sophia Martinez</h6>
+              <span class="role-toggle creative">Creative Director</span>
+            </div>
+          </div>
+          <p class="testimonial-text">
+            Savora reflects creativity at its finest. Every experience feels
+            intentional, artistic, and elegantly crafted.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-lg-6">
+        <div class="testimonial-card pro">
+          <div class="testimonial-top">
+            <img src="https://bootstrapmade.com/content/demo/Savora/assets/img/person/person-m-5.webp" alt="">
+            <div>
+              <h6>Alexander Wright</h6>
+              <span class="role-toggle ceo">CEO & Founder</span>
+            </div>
+          </div>
+          <p class="testimonial-text">
+            Savora is built on vision and excellence.
+            It sets a new benchmark for premium hospitality.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-lg-6">
+        <div class="testimonial-card pro">
+          <div class="testimonial-top">
+            <img src="https://bootstrapmade.com/content/demo/Savora/assets/img/person/person-f-6.webp" alt="">
+            <div>
+              <h6>Isabella Kim</h6>
+              <span class="role-toggle strategy">Product Strategist</span>
+            </div>
+          </div>
+          <p class="testimonial-text">
+            Every detail is strategically designed.
+            Savora delivers consistency, quality, and elegance.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-lg-6">
+        <div class="testimonial-card pro">
+          <div class="testimonial-top">
+            <img src="https://bootstrapmade.com/content/demo/Savora/assets/img/person/person-m-6.webp" alt="">
+            <div>
+              <h6>James Cooper</h6>
+              <span class="role-toggle tech">Tech Lead</span>
+            </div>
+          </div>
+          <p class="testimonial-text">
+            From a technical standpoint, Savora is flawless.
+            Performance and innovation are perfectly aligned.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ======= EXECUTIVE CHEF SECTION ======= -->
+<section class="executive-chef-section py-5">
+  <div class="container">
+    <div class="row align-items-center g-5">
+
+      <!-- LEFT: CONTENT -->
+      <div class="col-lg-6">
+
+        <!-- Badge -->
+        <span class="chef-badge">🏆 Executive Chef</span>
+
+        <!-- Name -->
+        <h2 class="chef-name">Eliot Johnson</h2>
+
+        <!-- Experience -->
+        <div class="chef-experience">
+          <span class="exp-number">15+</span>
+          <span class="exp-text">Years of Excellence</span>
+        </div>
+
+        <!-- Description -->
+        <p class="chef-description">
+          Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae.
+          Mauris viverra veniam sit amet lacus cursus, vel blandit libero tempus.
+          Nulla facilisi morbi tempus iaculis urna id volutpat lacus laoreet non curabitur gravida.
+        </p>
+
+        <!-- Awards -->
+        <div class="chef-awards-icons">
+          <div class="award-icon trophy">🏆 <span>James Beard Recognition</span></div>
+          <div class="award-icon star">⭐ <span>Michelin Star Featured</span></div>
+        </div>
+
+      </div>
+
+      <!-- RIGHT: IMAGE -->
+      <div class="col-lg-6">
+        <div class="chef-image-wrapper">
+          <img src="https://bootstrapmade.com/content/demo/Savora/assets/img/restaurant/chef-8.webp"
+               alt="Executive Chef Eliot Johnson">
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ======= OUR CHEFS SECTION ======= -->
+<section id="chefs" class="our-chefs-section py-5">
+  <div class="container">
+
+    <!-- Section Header -->
+    <div class="text-center mb-5">
+      <h2 class="chefs-title">Our Culinary Team</h2>
+      <p class="chefs-subtitle">
+        Passion, precision, and expertise behind every dish we serve
+      </p>
+    </div>
+
+    <!-- Chefs Cards -->
+    <div class="row g-4">
+
+      <!-- Chef 1 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="chef-card">
+          <div class="chef-img">
+            <img src="https://bootstrapmade.com/content/demo/Savora/assets/img/restaurant/chef-5.webp" alt="Elena Vasquez">
+          </div>
+          <div class="chef-info">
+            <h5>Elena Vasquez</h5>
+            <span class="chef-role">Head Pastry Chef</span>
+            <p>
+              Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua
+              consectetur adipiscing elit.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Chef 2 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="chef-card">
+          <div class="chef-img">
+            <img src="https://bootstrapmade.com/content/demo/Savora/assets/img/restaurant/chef-9.webp" alt="David Thompson">
+          </div>
+          <div class="chef-info">
+            <h5>David Thompson</h5>
+            <span class="chef-role">Sous Chef</span>
+            <p>
+              Ut enim ad minim veniam quis nostrud exercitation ullamco laboris
+              nisi ut aliquip ex ea commodo.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Chef 3 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="chef-card">
+          <div class="chef-img">
+            <img src="https://bootstrapmade.com/content/demo/Savora/assets/img/restaurant/chef-2.webp" alt="Maria Santos">
+          </div>
+          <div class="chef-info">
+            <h5>Maria Santos</h5>
+            <span class="chef-role">Kitchen Manager</span>
+            <p>
+              Duis aute irure dolor in reprehenderit in voluptate velit esse
+              cillum dolore eu fugiat nulla.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Chef 4 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="chef-card">
+          <div class="chef-img">
+            <img src="https://bootstrapmade.com/content/demo/Savora/assets/img/restaurant/chef-4.webp" alt="Roberto Kim">
+          </div>
+          <div class="chef-info">
+            <h5>Roberto Kim</h5>
+            <span class="chef-role">Wine Sommelier</span>
+            <p>
+              Excepteur sint occaecat cupidatat non proident sunt in culpa
+              qui officia deserunt mollit.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+ <!-- ======= RESERVATION SECTION ======= -->
+<section class="reservation-section py-5">
+  <div class="container">
+    <div class="row align-items-center g-5">
+
+      <!-- LEFT: FORM CONTENT -->
+      <div class="col-lg-6">
+
+        <span class="reservation-badge">🍽️ Make a Reservation</span>
+
+        <h2 class="reservation-title">Reserve Your Table Today</h2>
+
+        <p class="reservation-description">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+          Cras eget eros vitae magna eleifend lacinia a eget nisl.
+        </p>
+
+        <!-- Reservation Form -->
+        <form class="reservation-form">
+
+          <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" class="form-control" placeholder="Your Name" required>
+          </div>
+
+          <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" class="form-control" placeholder="Your Phone" required>
+          </div>
+
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" class="form-control" placeholder="Your Email" required>
+          </div>
+
+          <div class="form-group">
+            <label>Number of People</label>
+            <select class="form-control" required>
+              <option value="">Select guests</option>
+              <option>1 Person</option>
+              <option>2 People</option>
+              <option>3 People</option>
+              <option>4 People</option>
+              <option>5+ People</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group half">
+              <label>Reservation Date</label>
+              <input type="date" class="form-control" required>
+            </div>
+
+            <div class="form-group half">
+              <label>Reservation Time</label>
+              <input type="time" class="form-control" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Special Requests</label>
+            <textarea class="form-control" rows="4"
+              placeholder="Any special requests..."></textarea>
+          </div>
+
+          <button type="submit" class="btn-confirm">
+            ✅ Confirm Reservation
+          </button>
+
+        </form>
+
+      </div>
+
+      <!-- RIGHT: IMAGE + INFO -->
+      <div class="col-lg-6">
+
+        <div class="reservation-image-wrapper">
+          <img src="https://bootstrapmade.com/content/demo/Savora/assets/img/restaurant/showcase-4.webp"
+               alt="Restaurant Interior">
+        </div>
+
+        <!-- Restaurant Info -->
+        <div class="restaurant-info mt-4">
+
+          <div class="info-item">
+            ⏰ <strong>Opening Hours</strong><br>
+            Mon - Fri: 11:00 AM - 11:00 PM<br>
+            Sat - Sun: 10:00 AM - 12:00 AM
+          </div>
+
+          <div class="info-item">
+            📍 <strong>Our Location</strong><br>
+            5625 Riverside Avenue<br>
+            Newport, RI 02840
+          </div>
+
+          <div class="info-item">
+            📞 <strong>Reservations</strong><br>
+            +1 (401) 555-8792
+          </div>
+
+          <div class="info-item">
+            ✉️ <strong>Email Us</strong><br>
+            reservations@example.com
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+<section class="visit-section">
+
+  <div class="visit-wrapper">
+
+    <!-- LEFT SIDE -->
+    <div class="left-panel">
+
+      <!-- MAP -->
+      <div class="visit-map">
+        <iframe
+          src="https://www.google.com/maps?q=847+Broadway+Avenue+New+York+NY+10003&output=embed"
+          loading="lazy">
+        </iframe>
+      </div>
+
+      <!-- TRANSPORT & PARKING -->
+      <div class="transport-wrapper">
+
+        <div class="transport-card">
+          <div class="transport-icon">
+            <i class="fa-solid fa-train-subway"></i>
+          </div>
+          <div class="transport-text">
+            <h5>Subway</h5>
+            <p>
+              Union Square Station<br>
+              <span>4, 5, 6, L, N, Q, R, W</span>
+            </p>
+          </div>
+        </div>
+
+        <div class="transport-card">
+          <div class="transport-icon">
+            <i class="fa-solid fa-car"></i>
+          </div>
+          <div class="transport-text">
+            <h5>Valet Parking</h5>
+            <p>
+              Available Daily<br>
+              <span>From 5:00 PM</span>
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="visit-info">
+
+      <div class="info-box">
+        <div class="icon-circle">
+          <i class="fa-solid fa-location-dot"></i>
+        </div>
+        <div class="info-text">
+          <h4>Address</h4>
+          <p>
+            847 Broadway Avenue<br>
+            New York, NY 10003
+          </p>
+        </div>
+      </div>
+
+      <div class="info-box">
+        <div class="icon-circle">
+          <i class="fa-solid fa-phone-volume"></i>
+        </div>
+        <div class="info-text">
+          <h4>Reservations</h4>
+          <p>+1 (555) 234-5678</p>
+          <span>Recommended 24–48 hours advance booking</span>
+        </div>
+      </div>
+
+      <div class="info-box">
+        <div class="icon-circle">
+          <i class="fa-solid fa-clock"></i>
+        </div>
+        <div class="info-text">
+          <h4>Operating Hours</h4>
+          <p>
+            Tue – Thu: 5:00 PM – 10:00 PM<br>
+            Fri – Sat: 5:00 PM – 11:00 PM<br>
+            Sunday: 4:00 PM – 9:00 PM<br>
+            Monday: Closed
+          </p>
+        </div>
+      </div>
+
+      <!-- BUTTONS -->
+      <div class="visit-buttons">
+        <a href="#" class="btn book">
+          <i class="fa-solid fa-calendar-check"></i>
+          Book a Table
+        </a>
+        <a href="https://maps.google.com" target="_blank" class="btn direction">
+          <i class="fa-solid fa-location-arrow"></i>
+          Get Directions
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ======== Events Section ============ -->
+ <!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+<section class="event-section">
+  <div class="event-wrapper">
+
+    <!-- LEFT CONTENT -->
+    <div class="event-content">
+      <h1>Exceptional Events & Private Dining</h1>
+
+      <p>
+        Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium
+        doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo
+        inventore veritatis.
+      </p>
+
+      <div class="event-stats">
+        <div class="stat">
+          <h2>500+</h2>
+          <span>Events Hosted</span>
+        </div>
+        <div class="stat">
+          <h2>200</h2>
+          <span>Max Capacity</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT IMAGE -->
+    <div class="event-image-card">
+      <img
+        src="https://bootstrapmade.com/content/demo/Savora/assets/img/restaurant/event-2.webp"
+        alt="Private Dining Event">
+
+      <!-- SMALL FLOATING CARD -->
+      <div class="event-float-card">
+        <i class="fa-solid fa-calendar-check"></i>
+        <p>Book Your Event Today</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+<section class="package-section">
+  <div class="package-container">
+
+    <!-- HEADER -->
+    <div class="package-header">
+      <h1>Choose Your Perfect Package</h1>
+      <p>
+        Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis
+        suscipit laboriosam.
+      </p>
+    </div>
+
+    <!-- PACKAGE CARDS -->
+    <div class="package-grid">
+
+      <!-- STANDARD -->
+      <div class="package-card">
+        <h2>Standard Package</h2>
+        <h3>$89 <span>/ per person</span></h3>
+
+        <ul>
+          <li><i class="fa-solid fa-utensils"></i> 3-course dinner menu</li>
+          <li><i class="fa-solid fa-martini-glass"></i> Welcome cocktail hour</li>
+          <li><i class="fa-solid fa-handshake"></i> Event planning assistance</li>
+          <li><i class="fa-solid fa-tv"></i> Audio/visual equipment</li>
+          <li><i class="fa-solid fa-square-parking"></i> Complimentary parking</li>
+        </ul>
+
+        <button class="guest-btn outline">20–120 Guests</button>
+      </div>
+
+      <!-- PREMIUM (MOST POPULAR) -->
+      <div class="package-card premium">
+        <div class="popular-badge">
+          <i class="fa-solid fa-fire"></i> Most Popular
+        </div>
+
+        <h2>Premium Package</h2>
+        <h3>$129 <span>/ per person</span></h3>
+
+        <ul>
+          <li><i class="fa-solid fa-star"></i> 5-course gourmet menu</li>
+          <li><i class="fa-solid fa-wine-glass"></i> Premium wine selection</li>
+          <li><i class="fa-solid fa-user-tie"></i> Dedicated event coordinator</li>
+          <li><i class="fa-solid fa-chair"></i> Custom table arrangements</li>
+          <li><i class="fa-solid fa-camera"></i> Professional photography</li>
+        </ul>
+
+        <button class="guest-btn primary">30–80 Guests</button>
+      </div>
+
+      <!-- ESSENTIALS -->
+      <div class="package-card">
+        <h2>Essentials Package</h2>
+        <h3>$59 <span>/ per person</span></h3>
+
+        <ul>
+          <li><i class="fa-solid fa-bowl-food"></i> Buffet style dinner</li>
+          <li><i class="fa-solid fa-beer-mug-empty"></i> House wine & beer</li>
+          <li><i class="fa-solid fa-palette"></i> Basic decorations</li>
+          <li><i class="fa-solid fa-chair"></i> Standard seating</li>
+          <li><i class="fa-solid fa-clock"></i> 4-hour venue rental</li>
+        </ul>
+
+        <button class="guest-btn outline">15–60 Guests</button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="event-showcase-section">
+  <div class="event-showcase-container">
+
+    <div class="event-showcase-grid">
+
+      <!-- CORPORATE EVENTS -->
+      <div class="event-showcase-card">
+        <img src="https://bootstrapmade.com/content/demo/Savora/assets/img/restaurant/event-4.webp" alt="Corporate Events">
+        <div class="event-overlay">
+          <div class="event-text">
+            <h3>Corporate Events</h3>
+            <p>
+              Host professional corporate gatherings with refined dining,
+              seamless service, and elegant ambiance tailored for business success.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- WEDDING RECEPTION -->
+      <div class="event-showcase-card">
+        <img src="https://bootstrapmade.com/content/demo/Savora/assets/img/restaurant/event-6.webp" alt="Wedding Reception">
+        <div class="event-overlay">
+          <div class="event-text">
+            <h3>Wedding Reception</h3>
+            <p>
+              Celebrate your special day with exquisite cuisine, romantic décor,
+              and unforgettable moments crafted with perfection.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- WEDDING RECEPTIONS -->
+      <div class="event-showcase-card">
+        <img src="https://bootstrapmade.com/content/demo/Savora/assets/img/restaurant/event-9.webp" alt="Wedding Receptions">
+        <div class="event-overlay">
+          <div class="event-text">
+            <h3>Wedding Receptions</h3>
+            <p>
+              From intimate gatherings to grand celebrations, we provide timeless
+              elegance and flawless hospitality for every couple.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+<section class="contact-section">
+  <div class="contact-container">
+
+    <!-- HEADER -->
+    <div class="contact-header">
+      <h2>Contact</h2>
+      <p>
+        Necessitatibus eius consequatur ex aliquid fuga eum quidem sint
+        consectetur velit
+      </p>
+    </div>
+
+    <!-- GRID -->
+    <div class="contact-grid">
+
+      <!-- LEFT : CONTACT INFO CARD -->
+      <div class="contact-info-card">
+        <div class="accent-bar"></div>
+
+        <h3>Contact Information</h3>
+        <p class="contact-desc">
+          Feel free to reach out with any questions about the book, speaking
+          engagements, or media inquiries.
+        </p>
+
+        <div class="info-item">
+          <div class="info-icon">
+            <i class="fa-solid fa-envelope"></i>
+          </div>
+          <div class="info-text">
+            <span>Email</span>
+            <p>author@example.com</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="info-icon">
+            <i class="fa-solid fa-phone"></i>
+          </div>
+          <div class="info-text">
+            <span>Phone</span>
+            <p>+1 (555) 123-4567</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="info-icon">
+            <i class="fa-solid fa-location-dot"></i>
+          </div>
+          <div class="info-text">
+            <span>Address</span>
+            <p>
+              123 Book Street, Literary Lane<br>
+              Wordsmith City, NY 10001
+            </p>
+          </div>
+        </div>
+
+        <!-- SOCIAL ICONS -->
+        <div class="social-links">
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-github"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <!-- RIGHT : MESSAGE FORM -->
+      <div class="contact-form-card">
+        <div class="accent-bar"></div>
+
+        <h3>Send a Message</h3>
+
+        <form>
+          <div class="input-group">
+            <i class="fa-solid fa-user"></i>
+            <input type="text" placeholder="Your Name" required>
+          </div>
+
+          <div class="input-group">
+            <i class="fa-solid fa-envelope"></i>
+            <input type="email" placeholder="Email Address" required>
+          </div>
+
+          <div class="input-group textarea">
+            <i class="fa-solid fa-message"></i>
+            <textarea rows="4" placeholder="Your Message" required></textarea>
+          </div>
+
+          <button type="submit" class="send-btn">
+            <i class="fa-solid fa-paper-plane"></i>
+            Send Message
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- BRAND -->
+    <div class="footer-brand">
+      <h2>Savora</h2>
+      <p>
+        Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere
+        cubilia curae. Donec velit neque auctor sit amet aliquam vel ullamcorper
+        sit amet ligula.
+      </p>
+
+      <!-- NEWSLETTER -->
+      <div class="newsletter">
+        <h4>Stay Updated</h4>
+        <div class="newsletter-box">
+          <input type="email" placeholder="Enter your email">
+          <button>
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- COMPANY -->
+    <div class="footer-links">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Press</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- SOLUTIONS -->
+    <div class="footer-links">
+      <h4>Solutions</h4>
+      <ul>
+        <li><a href="#">Digital Strategy</a></li>
+        <li><a href="#">Cloud Computing</a></li>
+        <li><a href="#">Data Analytics</a></li>
+        <li><a href="#">AI Solutions</a></li>
+        <li><a href="#">Cybersecurity</a></li>
+      </ul>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="footer-contact">
+      <h4>Get in Touch</h4>
+
+      <p>
+        <i class="fa-solid fa-location-dot"></i>
+        2847 Maple Avenue<br>
+        Los Angeles, CA 90210<br>
+        United States
+      </p>
+
+      <p>
+        <i class="fa-solid fa-phone"></i>
+        +1 (555) 987-6543
+      </p>
+
+      <p>
+        <i class="fa-solid fa-envelope"></i>
+        contact@example.com
+      </p>
+
+      <!-- SOCIALS -->
+      <div class="footer-socials">
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#"><i class="fa-brands fa-github"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- COPYRIGHT -->
+  <div class="footer-bottom">
+    © 2026 Savora. All rights reserved.
+  </div>
+</footer>
+
+
+</body>
+</html>
